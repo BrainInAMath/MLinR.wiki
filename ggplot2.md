@@ -18,7 +18,7 @@ ggplot(Auto,aes(weight,mpg)) + geom_point() + ggtitle("MPG and Weight")
 
 
 
-![png](2.1.%20ggplot_files/2.1.%20ggplot_1_1.png)
+![png](2.1_ggplot_files/2.1_ggplot_1_1.png)
 
 
 Here notice that "ggplot" command does not plot anything, just forms a ground for other elements. The first argument is by default data.frame to be plotted and second argument "aes" is the aesthetics which is dimensions in context of "ggplot" command.
@@ -34,7 +34,7 @@ pl
 
 
 
-![png](2.1.%20ggplot_files/2.1.%20ggplot_3_1.png)
+![png](2.1_ggplot_files/2.1_ggplot_3_1.png)
 
 
 
@@ -46,7 +46,7 @@ pl
 
 
 
-![png](2.1.%20ggplot_files/2.1.%20ggplot_4_1.png)
+![png](2.1_ggplot_files/2.1_ggplot_4_1.png)
 
 
 
@@ -58,7 +58,7 @@ pl
 
 
 
-![png](2.1.%20ggplot_files/2.1.%20ggplot_5_1.png)
+![png](2.1_ggplot_files/2.1_ggplot_5_1.png)
 
 
 ### Adding lines and basic formatting
@@ -81,7 +81,7 @@ pl
 
 
 
-![png](2.1.%20ggplot_files/2.1.%20ggplot_7_1.png)
+![png](2.1_ggplot_files/2.1_ggplot_7_1.png)
 
 
 As data.frame object is easy to be managed, it is just enough to extract information that has the same length with your data to add your data.frame:
@@ -105,7 +105,7 @@ pl
 
 
 
-![png](2.1.%20ggplot_files/2.1.%20ggplot_9_1.png)
+![png](2.1_ggplot_files/2.1_ggplot_9_1.png)
 
 
 
@@ -122,7 +122,7 @@ pl
 
 
 
-![png](2.1.%20ggplot_files/2.1.%20ggplot_10_1.png)
+![png](2.1_ggplot_files/2.1_ggplot_10_1.png)
 
 
 
@@ -137,7 +137,7 @@ pl
 
 
 
-![png](2.1.%20ggplot_files/2.1.%20ggplot_11_1.png)
+![png](2.1_ggplot_files/2.1_ggplot_11_1.png)
 
 
 
@@ -156,7 +156,7 @@ pl
 
 
 
-![png](2.1.%20ggplot_files/2.1.%20ggplot_12_2.png)
+![png](2.1_ggplot_files/2.1_ggplot_12_2.png)
 
 
 
@@ -176,7 +176,7 @@ pl
 
 
 
-![png](2.1.%20ggplot_files/2.1.%20ggplot_13_2.png)
+![png](2.1_ggplot_files/2.1_ggplot_13_2.png)
 
 
 
