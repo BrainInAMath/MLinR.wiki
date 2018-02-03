@@ -1,6 +1,7 @@
+
 Visualization in R is easier than it is usually thought. The main logic is all the same; it is better to have the data in form of a data.frame object, otherwise it would be harder to add extra information.
 
-To begin with, we are going to import a sample data; Auto from ISLR package and create another version in matrix form:
+To begin with, we are going to import a sample data; Auto (in a data.frame form) from ISLR package which is used for educational purposes. We also create another version in matrix form to show the differences.
 
 
 ```R
@@ -29,7 +30,7 @@ head(Auto)
 
 
 ### An Old Skool Way
-An _old skool_ method to plot is to pass x and y _separately_ into plot function. Notice after executing plot command, title command adds the title over graph.   
+An _old skool_ method to plot is to pass x and y _separately_ into plot function. Notice after executing "plot" command, "title" command adds the title over the existing graph, not replotting anything.   
 
 
 ```R
@@ -69,3 +70,6 @@ title("MPG vs Weight")
 
 ![png](2_Visualization_files/2_Visualization_7_0.png)
 
+
+### Further Examples
+Of course the extend of "plot" is unlimited however we are not going further to promote __ggplot__, a library that made R somewhat _better_.
