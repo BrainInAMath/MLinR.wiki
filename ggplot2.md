@@ -180,15 +180,5 @@ pl
 
 
 
-```R
-!jupyter nbconvert --to markdown 2.1.\ ggplot
-
-```
-
-
-    Error in parse(text = x, srcfile = src): <text>:1:10: unexpected symbol
-    1: !jupyter nbconvert
-                 ^
-    Traceback:
 
 
