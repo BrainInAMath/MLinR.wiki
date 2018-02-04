@@ -1,4 +1,3 @@
-
 __ggplot__ is a plotting library that gives a fairy touch to R. It is maybe the second best thing happened to R after the release of RStudio. See this [link](https://www.google.com.tr/search?q=before+and+after&client=ubuntu&hs=Ncf&channel=fs&dcr=0&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjEx8SO6InZAhUH5qQKHbtQDGIQ_AUICigB&biw=1301&bih=668) for further details.
 
 ggplot follows a similar logic with plot, you first plot, then add titles, lines and any other format; but here we use '+' to add layers instead of just passing to a new line. To begin with we will again import ISLR that contains Auto data.frame:

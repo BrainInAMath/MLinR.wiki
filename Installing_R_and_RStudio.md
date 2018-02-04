@@ -1,4 +1,3 @@
-
 R is open-source (which also means that it's free) and is a lightweight program. It is easy to download and easy to install. If you are using Windows or Mac, you can download R from CRAN website. If you are using Linux, we recommend you to follow other instructions than in CRAN:
 
 ##### For Windows

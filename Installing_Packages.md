@@ -1,4 +1,3 @@
-
 R is in the purgatory between being a statistical software and a programming language. It was initially published as a statistical programming language however as with the recent developments in Data Science and Machine Learning, it expanded more into programming language space. Now its boundaries are unlimited; you can manage your databases, scrape the web, parse Natural Languages or even send automatic tweets. 
 
 Relative to other languages such as Java, C and C++, its language is easy to be adapted, even for people who are agnostic to programming culture. Thus it became widespread with release of RStudio which made it basicly _aesthetic_. It now invites people from any background to design their own programmes.

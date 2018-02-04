@@ -1,4 +1,3 @@
-
 Visualization in R is easier than it is usually thought. The main logic is all the same; it is better to have the data in form of a data.frame object, otherwise it would be harder to add extra information.
 
 To begin with, we are going to import a sample data; Auto (in a data.frame form) from ISLR package which is used for educational purposes. We also create another version in matrix form to show the differences.
